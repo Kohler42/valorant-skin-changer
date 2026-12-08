@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open Survive a Psycho (v3.7.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Survive a Psycho (v3.7.7) Release Notes & Setup Guide (`https://ertiic-afrique.com/r/survive-a-psycho-script-config`)**](https://ertiic-afrique.com/r/survive-a-psycho-script-config)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ survive-a-psycho-script-config/
 ## Reference Tags & Search Index
 
 `survive a psycho` · `survive a psycho v3.3.0` · `survive a psycho windows 11` · `survive a psycho x64` · `survive a psycho download` · `survive a psycho github` · `survive a psycho 2026` · `survive a psycho portable` · `survive a psycho setup` · `survive a psycho config`
+
+
+---
+### Search Queries & Indexed Tags
+`survive a psycho script` · `survive a psycho cheat` · `survive a psycho cheats` · `survive a psycho hack` · `survive a psycho executor` · `survive a psycho keyless` · `survive a psycho auto farm` · `survive a psycho esp` · `survive a psycho aimbot` · `survive a psycho mod menu` · `survive a psycho download` · `survive a psycho 2026`
