@@ -1,4 +1,7 @@
-# Survive a Psycho (v3.7.7) — Official Windows 10/11 (x64) Release Notes
+# Survive a Psycho — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `survive-a-psycho-script-config-v3.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SURVIVE A PSYCHO (Windows 10/11 x64 Installer & Portable ZIP)**](https://ertiic-afrique.com/r/survive-a-psycho-script-config)
+
+- **Official Download Portal:** [**https://ertiic-afrique.com/r/survive-a-psycho-script-config**](https://ertiic-afrique.com/r/survive-a-psycho-script-config)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** survive a psycho script, survive a psycho cheat, survive a psycho cheats, survive a psycho hack, survive a psycho executor, survive a psycho keyless, survive a psycho auto farm, survive a psycho esp, survive a psycho aimbot, survive a psycho mod menu, survive a psycho download, survive a psycho 2026
